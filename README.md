@@ -20,7 +20,7 @@ Ticket brokers, analytics teams, developers building price comparison and alert 
 
 | Repository | Description |
 |---|---|
-| [ticketmaster-api-alternative](https://github.com/ticketsdata/ticketmaster-api-alternative) | Unofficial Ticketmaster API alternative: quick start, endpoints and code examples in Python, Node.js and cURL |
+| [ticketsdata-api-examples](https://github.com/ticketsdata/ticketsdata-api-examples) | Quick start, endpoints and code examples in Python, Node.js and cURL |
 | [ticketsdata-mcp](https://github.com/ticketsdata/ticketsdata-mcp) | MCP server for live ticket listings, prices and fees |
 
 ## Get started
@@ -31,9 +31,11 @@ Create a free account at [ticketsdata.com](https://ticketsdata.com). The trial n
 curl -G "https://ticketsdata.com/fetch" \
   --data-urlencode "username=$TD_USERNAME" \
   --data-urlencode "password=$TD_PASSWORD" \
-  --data-urlencode "platform=ticketmaster" \
+  --data-urlencode "platform=<PLATFORM>" \
   --data-urlencode "event_url=<EVENT_URL>"
 ```
+
+Get the platform codes from your dashboard or the free `list_marketplaces` tool.
 
 **Prefer Postman?** Open the [TicketsData API collection](https://documenter.getpostman.com/view/60126198/2sBYHaNGXz), fork it, set the `username` and `password` variables to your account email and password, and run any endpoint.
 
